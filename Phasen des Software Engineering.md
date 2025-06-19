@@ -32,7 +32,7 @@ Schichtenarchitektur:
 ## Design
 
 Jede Hauptfunktionalität wird als Modul entworfen und getestet.  
-Module: `sensor`, `control`, `safety`, `burner`, `ui`
+Module: `sensor`, `control`, `safety`, `burner`, `gui`
 
 ![Moduldiagramm.png](./media/Moduldiagramm.png)
 
@@ -42,7 +42,7 @@ Module: `sensor`, `control`, `safety`, `burner`, `ui`
 - Git für Versionskontrolle (öffentlich auf GitHub)
 - Branches für Iterationen
 - pytest für Tests
-- draw.io für Architektur/Diagramme
+- PlantUML für Architektur/Diagramme
 
 ## Software Test
 

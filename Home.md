@@ -40,3 +40,7 @@
   - Logger
 
 ## Einsatz von KI
+- Code Generierung und Vervollständigung
+- Dokumentation Generierung und Vervollständigung
+- Umformatieren von Code und Dokumentation
+- Hilfe bei Fehlerbehandlung

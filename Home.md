@@ -2,7 +2,6 @@
 
 ## 📘 Inhalte
 - [Anwendung Vorschau](Anwendung-Vorschau)
-- [Genereller Plan](Architecture)
 - [Phasen des Software Engineering](Phasen-des-Software-Engineering)
 
 

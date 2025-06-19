@@ -1,9 +1,38 @@
-# Welcome to MyProject Wiki
+# Software Engineering: Heizung - Brennersteuerung Wiki
 
-## 📘 Table of Contents
-- [Anwendung](Anwendung)
-- [Architecture Overview](Architecture)
-- [API Documentation](API)
-- [Contributing Guidelines](Contributing)
-- [FAQ](FAQ)
+## 📘 Inhalte
+- [Anwendung Vorschau](Anwendung Vorschau)
+- [Genereller Plan](Architecture)
+- [Phasen des Software Engineering](Phasen des Software Engineering)
 
+
+# Genereller Plan
+
+## Teilfunktionalitäten
+
+- **Temperaturmessung:**  
+  Simulation eines Sensors zur Erfassung der Kesseltemperatur
+
+- **Sollwertregelung:**  
+  Vergleich zwischen Ist- und Solltemperatur, Steuerung des Heizbetriebs
+
+- **Brennersteuerung:**  
+  Steuerlogik: Ein-/Ausschalten des Brenners
+
+- **Sicherheitsüberwachung:**  
+  Notabschaltung bei Fehlfunktionen (Übertemperatur, Sensorfehler)
+
+- **Benutzeroberfläche:**  
+  Einfaches GUI zur Anzeige und Einstellung von Parametern
+
+## Iterative Vorgehensweise
+
+- **Iteration 1**
+  - Temperaturmessung + Regelung + Brennerstatus
+  - Ausgabe auf der Konsole
+- **Iteration 2**
+  - Einführung von Checks bzw. Fehlerbehandlung
+  - Visualisierung
+- **Iteration 3**
+  - Vollständige UI
+  - Logger

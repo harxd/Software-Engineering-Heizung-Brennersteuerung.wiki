@@ -1,5 +1,3 @@
-# Anwendung
-
 ## Ausführen der Anwendung
 
 Iteration 1: Branch Iteration-1 pullen  

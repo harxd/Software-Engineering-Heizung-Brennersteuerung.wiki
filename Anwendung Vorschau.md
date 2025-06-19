@@ -8,9 +8,11 @@ Kommandozeile im Projektordner:
 `python main.py`
 
 ## Tests
+PyTest installieren:  
+`pip install pytest`
 
 Kommandozeile im Projektordner:  
-`pytest tests/`
+`pytest`
 
 ## Vorschau
 

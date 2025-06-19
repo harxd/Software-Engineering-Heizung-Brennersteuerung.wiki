@@ -20,18 +20,26 @@ Kommandozeile im Projektordner:
 
 ### Iteration 1
 
-![Iteration-1-22-Grad-Brenner-An.png](media/Iteration-1-22-Grad-Brenner-An.png)
-![Iteration-1-27-Grad-Brenner-An.png](media/Iteration-1-27-Grad-Brenner-An.png)
-![Iteration-1-27-Grad-Brenner-Aus.png](media/Iteration-1-27-Grad-Brenner-Aus.png)
-![Iteration-1-Simulation-beendet.png](media/Iteration-1-Simulation-beendet.png)
+![Iteration-1-22-Grad-Brenner-An.png](media/Iteration-1-22-Grad-Brenner-An.png)  
+![Iteration-1-27-Grad-Brenner-An.png](media/Iteration-1-27-Grad-Brenner-An.png)  
+![Iteration-1-27-Grad-Brenner-Aus.png](media/Iteration-1-27-Grad-Brenner-Aus.png)  
+![Iteration-1-Simulation-beendet.png](media/Iteration-1-Simulation-beendet.png)  
 
 ### Iteration 2
 
 ![Iteration-2-Brenner-An.png](media/Iteration-2-Brenner-An.png)
-![Iteration-2-Brenner-Aus.png](media/Iteration-2-Brenner-Aus.png) <br>
-**Tests** <br>
+![Iteration-2-Brenner-Aus.png](media/Iteration-2-Brenner-Aus.png)  
+**Tests**  
 ![Iteration-2-Tests.png](media/Iteration-2-Tests.png)
 
 ### Iteration 3
 
-TODO
+![Iteration-3-Brenner-An.png](media/Iteration-3-Brenner-An.png)
+![Iteration-3-Brenner-Aus.png](media/Iteration-3-Brenner-Aus.png)  
+**Not-Aus und Notüberbrückung**  
+![Iteration-3-Not-Aus.png](media/Iteration-3-Not-Aus.png)
+![Iteration-3-Notüberbrückung.png](media/Iteration-3-Not%C3%BCberbr%C3%BCckung.png)  
+**Logger**  
+![Iteration-3-Logger.png](media/Iteration-3-Logger.png)  
+**Tests**  
+![Iteration-3-Tests.png](media/Iteration-3-Tests.png)

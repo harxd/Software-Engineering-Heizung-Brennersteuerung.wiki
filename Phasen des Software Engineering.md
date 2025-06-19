@@ -41,11 +41,10 @@ Module: `sensor`, `control`, `safety`, `burner`, `ui`
 - Programmiersprache: Python
 - Git für Versionskontrolle (öffentlich auf GitHub)
 - Branches für Iterationen
-- pytest für Unit-Tests (leichter als unittest)
+- pytest für Tests
 - draw.io für Architektur/Diagramme
 
 ## Software Test
 
 - Unit-Tests: Automatisiertes Testen einzelner Komponenten
 - Integrationstests: Überprüfung des Zusammenspiels der Komponenten
-- Systemtests: Gesamtsystemprüfung unter realistischen Bedingungen

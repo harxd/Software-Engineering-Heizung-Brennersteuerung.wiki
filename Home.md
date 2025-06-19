@@ -1,9 +1,9 @@
 # Software Engineering: Heizung - Brennersteuerung Wiki
 
 ## 📘 Inhalte
-- [Anwendung Vorschau](Anwendung Vorschau)
+- [Anwendung Vorschau](Anwendung-Vorschau)
 - [Genereller Plan](Architecture)
-- [Phasen des Software Engineering](Phasen des Software Engineering)
+- [Phasen des Software Engineering](Phasen-des-Software-Engineering)
 
 
 # Genereller Plan

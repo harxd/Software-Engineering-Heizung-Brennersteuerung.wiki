@@ -1,11 +1,14 @@
 # Software Engineering: Heizung - Brennersteuerung Wiki
 
-## 📘 Inhalte
-- [Anwendung Vorschau](Anwendung-Vorschau)
-- [Phasen des Software Engineering](Phasen-des-Software-Engineering)
+## Inhalte
+### [Anwendung Vorschau](Anwendung-Vorschau)
+### **[Phasen des Software Engineering](Phasen-des-Software-Engineering)**
 
+<br>
+<br>
+<br>
 
-# Genereller Plan
+# Allgemeines Vorgehen
 
 ## Teilfunktionalitäten
 
@@ -35,3 +38,5 @@
 - **Iteration 3**
   - Vollständige UI
   - Logger
+
+## Einsatz von KI

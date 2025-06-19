@@ -38,7 +38,7 @@ Kommandozeile im Projektordner:
 ![Iteration-3-Brenner-Aus.png](media/Iteration-3-Brenner-Aus.png)  
 **Not-Aus und Notüberbrückung**  
 ![Iteration-3-Not-Aus.png](media/Iteration-3-Not-Aus.png)
-![Iteration-3-Notüberbrückung.png](media/Iteration-3-Not%C3%BCberbr%C3%BCckung.png)  
+![Iteration-3-Notüberbrückung.png](media/Iteration-3-Notueberbrueckung.png)  
 **Logger**  
 ![Iteration-3-Logger.png](media/Iteration-3-Logger.png)  
 **Tests**  

@@ -11,3 +11,23 @@ Kommandozeile im Projektordner:
 
 Kommandozeile im Projektordner:  
 `pytest tests/`
+
+## Vorschau
+
+### Iteration 1
+
+![Iteration-1-22-Grad-Brenner-An.png](media/Iteration-1-22-Grad-Brenner-An.png)
+![Iteration-1-27-Grad-Brenner-An.png](media/Iteration-1-27-Grad-Brenner-An.png)
+![Iteration-1-27-Grad-Brenner-Aus.png](media/Iteration-1-27-Grad-Brenner-Aus.png)
+![Iteration-1-Simulation-beendet.png](media/Iteration-1-Simulation-beendet.png)
+
+### Iteration 2
+
+![Iteration-2-Brenner-An.png](media/Iteration-2-Brenner-An.png)
+![Iteration-2-Brenner-Aus.png](media/Iteration-2-Brenner-Aus.png) <br>
+**Tests** <br>
+![Iteration-2-Tests.png](media/Iteration-2-Tests.png)
+
+### Iteration 3
+
+TODO

@@ -12,19 +12,19 @@
 
 ## Teilfunktionalitäten
 
-- **Temperaturmessung:**  
+- **Temperaturmessung**  
   Simulation eines Sensors zur Erfassung der Kesseltemperatur
 
-- **Sollwertregelung:**  
+- **Sollwertregelung**  
   Vergleich zwischen Ist- und Solltemperatur, Steuerung des Heizbetriebs
 
-- **Brennersteuerung:**  
+- **Brennersteuerung**  
   Steuerlogik: Ein-/Ausschalten des Brenners
 
-- **Sicherheitsüberwachung:**  
+- **Sicherheitsüberwachung**  
   Notabschaltung bei Fehlfunktionen (Übertemperatur, Sensorfehler)
 
-- **Benutzeroberfläche:**  
+- **Benutzeroberfläche**  
   Einfaches GUI zur Anzeige und Einstellung von Parametern
 
 ## Iterative Vorgehensweise
